@@ -1,0 +1,464 @@
+[
+  {
+    "objectID": "Chapter_2.html#quote-of-the-day",
+    "href": "Chapter_2.html#quote-of-the-day",
+    "title": "Data Visualization",
+    "section": "Quote of the day",
+    "text": "Quote of the day\n\n“Maturity of mind is the capacity to endure uncertainty.”\n\n- John Finley"
+  },
+  {
+    "objectID": "Chapter_2.html#random-sampling",
+    "href": "Chapter_2.html#random-sampling",
+    "title": "Data Visualization",
+    "section": "Random sampling",
+    "text": "Random sampling\nThe main assumptions of all statistical techniques is that your data come from a random sample.\n\n\nDefinition: In a random sample, each member of a population has an equal and independent chance of being selected.\n\n\n\nRandom sampling\n\nminimizes bias (equal) and\nmakes it possible to measure the amount of (quantify precision) sampling error (independent)"
+  },
+  {
+    "objectID": "Chapter_2.html#random-sampling-class-discussion",
+    "href": "Chapter_2.html#random-sampling-class-discussion",
+    "title": "Data Visualization",
+    "section": "Random sampling (Class discussion)",
+    "text": "Random sampling (Class discussion)\nIn a recent study, researchers took electrophysiological measurements from the brains of two rhesus macaques (monkeys). Forty neurons were tested in each monkey, yielding a total of 80 measurements.\n\n\nDo the 80 neurons constitute a random sample? Why or why not?\n\n\n\nLack of independence"
+  },
+  {
+    "objectID": "Chapter_2.html#random-sampling-class-discussion-1",
+    "href": "Chapter_2.html#random-sampling-class-discussion-1",
+    "title": "Data Visualization",
+    "section": "Random sampling (Class discussion)",
+    "text": "Random sampling (Class discussion)\nIn a recent study, researchers took electrophysiological measurements from the brains of two rhesus macaques (monkeys). Forty neurons were tested in each monkey, yielding a total of 80 measurements.\n\nIf the 80 measurements were analyzed as though they constituted a random sample, what consequences would this have for the estimate of the measurement in the monkey population?\n\n\nIncorrect precision of estimate (most likely underestimated)"
+  },
+  {
+    "objectID": "Chapter_2.html#random-sampling-and-pseudoreplication",
+    "href": "Chapter_2.html#random-sampling-and-pseudoreplication",
+    "title": "Data Visualization",
+    "section": "Random sampling and pseudoreplication",
+    "text": "Random sampling and pseudoreplication\n\n\nReminder: Whether a sample is a random sample depends on:      (a) What is the population of interest?     (b) What is considered a replicate?"
+  },
+  {
+    "objectID": "Chapter_2.html#random-sampling-and-pseudoreplication-1",
+    "href": "Chapter_2.html#random-sampling-and-pseudoreplication-1",
+    "title": "Data Visualization",
+    "section": "Random sampling and pseudoreplication",
+    "text": "Random sampling and pseudoreplication\n\n\nDefinition: A replicate is an independent unit of a sample from a population.\n\n\n\nTreating replicates as if they were independent when they are not is called pseudoreplication.\n\n\nPseudoreplication ends up (1) giving a false sense of increased precision, and (2) reduces the generality of the results."
+  },
+  {
+    "objectID": "Chapter_2.html#replication-example",
+    "href": "Chapter_2.html#replication-example",
+    "title": "Data Visualization",
+    "section": "Replication: Example",
+    "text": "Replication: Example\nAssignment Problem 21\n\nIn a study of heart rate in ocean-diving birds, researchers harnessed 10 randomly sampled, wild-caught cormorants to a laboratory contraption that monitored vital signs. Each cormorant was subjected to six artificial “dives” over the following week (one dive per day). A dive consisted of rapidly immersing the head of the bird in water by tipping the harness. In this way, a sample of 60 measurements of heart rate in diving birds was obtained. Do these 60 measurements represent a random sample? Why or why not?"
+  },
+  {
+    "objectID": "Chapter_2.html#data-visualization",
+    "href": "Chapter_2.html#data-visualization",
+    "title": "Data Visualization",
+    "section": "Data Visualization",
+    "text": "Data Visualization\n\n  \n\nAllison Horst\n\n\n\n\n“Numerical quantities focus on expected values, graphical summaries on unexpected values.”\n\n - John Tukey"
+  },
+  {
+    "objectID": "Chapter_2.html#communicating-with-data-visualization",
+    "href": "Chapter_2.html#communicating-with-data-visualization",
+    "title": "Data Visualization",
+    "section": "Communicating with data visualization",
+    "text": "Communicating with data visualization\n\n  \n\nhttp://www.gapminder.org/"
+  },
+  {
+    "objectID": "Chapter_2.html#data-is-beautiful",
+    "href": "Chapter_2.html#data-is-beautiful",
+    "title": "Data Visualization",
+    "section": "Data is beautiful!",
+    "text": "Data is beautiful!\n\n  \n\nhttps://www.reddit.com/r/dataisbeautiful"
+  },
+  {
+    "objectID": "Chapter_2.html#data-is-ugly",
+    "href": "Chapter_2.html#data-is-ugly",
+    "title": "Data Visualization",
+    "section": "Data is ugly!",
+    "text": "Data is ugly!\n\n  \n\nhttps://www.reddit.com/r/dataisugly"
+  },
+  {
+    "objectID": "Chapter_2.html#what-is-data",
+    "href": "Chapter_2.html#what-is-data",
+    "title": "Data Visualization",
+    "section": "What is data?",
+    "text": "What is data?\n\n\nDefinition: Variables are characteristics that differ among objects of interest.\n\n\n\n\n\nDefinition: Data are the measurements of one or more variables made on a sample of objects of interest.\n\n\n\n\nData, essentially, is any measurement of the real world since\n\n\\(n=1\\) counts as a sample,\nvariables can technically have only one possible value (i.e. no variation)"
+  },
+  {
+    "objectID": "Chapter_2.html#types-of-data",
+    "href": "Chapter_2.html#types-of-data",
+    "title": "Data Visualization",
+    "section": "Types of data",
+    "text": "Types of data\n\nCategorical variable (qualitative)\n\nNominal (levels have no inherent ordering)\nOrdinal (levels have an inherent ordering)\n\n\n\nThe factor data type in R?\n\nNumerical variable (quantitative)\n\nContinuous\nDiscrete\n\n\n\n\nThe numeric data type in R?"
+  },
+  {
+    "objectID": "Chapter_2.html#types-of-data-class-discussion",
+    "href": "Chapter_2.html#types-of-data-class-discussion",
+    "title": "Data Visualization",
+    "section": "Types of data (Class discussion)",
+    "text": "Types of data (Class discussion)\n\n\nDiscuss: Would the fraction of birds in a large sample infected with avian flu virus be a discrete or continuous numerical variable?\n\n\n\n\n\nAnswer: Neither! The variable of interest here is actually categorical (nominal). Why?\n\n\n\n\nAsk yourself the following questions:\n\nWhat is the population of interest?\nWhat measurement is being taken on objects in population?\nWhat are the characteristics of this measurement (i.e. data type)?"
+  },
+  {
+    "objectID": "Chapter_2.html#plots-and-data-types",
+    "href": "Chapter_2.html#plots-and-data-types",
+    "title": "Data Visualization",
+    "section": "Plots and data types",
+    "text": "Plots and data types\nFrequency distributions of univariate data\n\n\n\nType of data\nGraphical method\n\n\n\n\nCategorical\nBar graph\n\n\nNumerical\nHistogram"
+  },
+  {
+    "objectID": "Chapter_2.html#plots-and-data-types-1",
+    "href": "Chapter_2.html#plots-and-data-types-1",
+    "title": "Data Visualization",
+    "section": "Plots and data types",
+    "text": "Plots and data types\nShowing association of bivariate data\n\n\n\nType of data\nGraphical method\n\n\n\n\nTwo numerical\nScatter plot\n\n\n”\nLine plot\n\n\n”\nMap\n\n\nTwo categorical\nGrouped bar graph\n\n\n”\nMosaic plot\n\n\nMixed\nStrip chart\n\n\n”\nBox plot\n\n\n”\nMultiple histograms\n\n\n”\nCumulative frequency distributions"
+  },
+  {
+    "objectID": "Chapter_2.html#plots-and-data-types-2",
+    "href": "Chapter_2.html#plots-and-data-types-2",
+    "title": "Data Visualization",
+    "section": "Plots and data types",
+    "text": "Plots and data types"
+  },
+  {
+    "objectID": "Chapter_2.html#visualize-before-you-analyze",
+    "href": "Chapter_2.html#visualize-before-you-analyze",
+    "title": "Data Visualization",
+    "section": "Visualize before you analyze!!!",
+    "text": "Visualize before you analyze!!!\nData visualization is one step in exploratory data analysis.\n\n\nQuote: …the first step in any data analysis or statistical procedure is to graph the data and look at it. Humans are a visual species, with brains evolved to process visual information. Take advantage of millions of years of evolution, and look at visual representations of your data before doing anything else.\n\n\n- Whitlock & Schluter"
+  },
+  {
+    "objectID": "Chapter_2.html#visualize-before-you-analyze-1",
+    "href": "Chapter_2.html#visualize-before-you-analyze-1",
+    "title": "Data Visualization",
+    "section": "Visualize before you analyze!!!",
+    "text": "Visualize before you analyze!!!\nData visualization is one step in exploratory data analysis."
+  },
+  {
+    "objectID": "Chapter_2.html#four-rules-of-graphing",
+    "href": "Chapter_2.html#four-rules-of-graphing",
+    "title": "Data Visualization",
+    "section": "Four Rules of Graphing",
+    "text": "Four Rules of Graphing\n\n\n\n\n\nShow the data.\nMake patterns in the data easy to see.\nRepresent magnitudes honestly.\nDraw graphical elements clearly."
+  },
+  {
+    "objectID": "Chapter_2.html#transform-before-visualize",
+    "href": "Chapter_2.html#transform-before-visualize",
+    "title": "Data Visualization",
+    "section": "Transform before visualize!",
+    "text": "Transform before visualize!\n\n\nIf you want to graph some data, you most likely will need to manipulate the data first to put it in the right form."
+  },
+  {
+    "objectID": "Chapter_2.html#figure-2.1-2.-locust-serotonin",
+    "href": "Chapter_2.html#figure-2.1-2.-locust-serotonin",
+    "title": "Data Visualization",
+    "section": "Figure 2.1-2. Locust serotonin",
+    "text": "Figure 2.1-2. Locust serotonin\nStrip chart of serotonin levels in the central nervous system of desert locusts that were experimentally crowded for 0 (the control group), 1, and 2 hours. (left panel)"
+  },
+  {
+    "objectID": "Chapter_2.html#figure-2.1-2.-locust-serotonin---load-data",
+    "href": "Chapter_2.html#figure-2.1-2.-locust-serotonin---load-data",
+    "title": "Data Visualization",
+    "section": "Figure 2.1-2. Locust serotonin - Load data",
+    "text": "Figure 2.1-2. Locust serotonin - Load data\nRead the data and store in data frame (here named locustData). The following command uses read.csv to grab the data from a file on my computer.\n\nlocustData &lt;- read.csv(here(\"Data\", \"chapter02\", \"chap02f1_2locustSerotonin.csv\"))\n\n\nThe read.csv command reads a CSV (comma-separated value) file. It’s argument can be a file on your computer or a location to the file on the web via a URL.\n\n\n\n\nQuestion: So where is the data for the book?"
+  },
+  {
+    "objectID": "Chapter_2.html#figure-2.1-2.-locust-serotonin---look-at-data",
+    "href": "Chapter_2.html#figure-2.1-2.-locust-serotonin---look-at-data",
+    "title": "Data Visualization",
+    "section": "Figure 2.1-2. Locust serotonin - Look at data",
+    "text": "Figure 2.1-2. Locust serotonin - Look at data\nShow the first few lines of the data, to ensure it read correctly. Determine the number of cases in the data.\n\nhead(locustData)\n\n  serotoninLevel treatmentTime\n1            5.3             0\n2            4.6             0\n3            4.5             0\n4            4.3             0\n5            4.2             0\n6            3.6             0"
+  },
+  {
+    "objectID": "Chapter_2.html#figure-2.1-2.-locust-serotonin---look-at-data-1",
+    "href": "Chapter_2.html#figure-2.1-2.-locust-serotonin---look-at-data-1",
+    "title": "Data Visualization",
+    "section": "Figure 2.1-2. Locust serotonin - Look at data",
+    "text": "Figure 2.1-2. Locust serotonin - Look at data\nShow the first few lines of the data, to ensure it read correctly. Determine the number of cases in the data.\n\nnrow(locustData)\n\n[1] 30"
+  },
+  {
+    "objectID": "Chapter_2.html#figure-2.1-2.-locust-serotonin---look-at-data-2",
+    "href": "Chapter_2.html#figure-2.1-2.-locust-serotonin---look-at-data-2",
+    "title": "Data Visualization",
+    "section": "Figure 2.1-2. Locust serotonin - Look at data",
+    "text": "Figure 2.1-2. Locust serotonin - Look at data\nCheck the object type of the variables using str.\n\nstr(locustData)\n\n'data.frame':   30 obs. of  2 variables:\n $ serotoninLevel: num  5.3 4.6 4.5 4.3 4.2 3.6 3.7 3.3 12.1 18 ...\n $ treatmentTime : int  0 0 0 0 0 0 0 0 0 0 ..."
+  },
+  {
+    "objectID": "Chapter_2.html#figure-2.1-2.-locust-serotonin---graph-data",
+    "href": "Chapter_2.html#figure-2.1-2.-locust-serotonin---graph-data",
+    "title": "Data Visualization",
+    "section": "Figure 2.1-2. Locust serotonin - Graph data",
+    "text": "Figure 2.1-2. Locust serotonin - Graph data\nDraw a stripchart (reproduces Figure 2.1-2).\n\nggplot(data = locustData, aes(x = treatmentTime, y = serotoninLevel)) +\n    geom_jitter(color = \"firebrick\", size = 3, width = 0.15) +\n    labs(x = \"Treatment time (hours)\", y = \"Serotonin (pmoles)\") + \n    theme_classic()"
+  },
+  {
+    "objectID": "Chapter_2.html#figure-2.1-2.-locust-serotonin---graph-data-1",
+    "href": "Chapter_2.html#figure-2.1-2.-locust-serotonin---graph-data-1",
+    "title": "Data Visualization",
+    "section": "Figure 2.1-2. Locust serotonin - Graph data",
+    "text": "Figure 2.1-2. Locust serotonin - Graph data\nDraw a stripchart (reproduces Figure 2.1-2)."
+  },
+  {
+    "objectID": "Chapter_2.html#practice-problem-5",
+    "href": "Chapter_2.html#practice-problem-5",
+    "title": "Data Visualization",
+    "section": "Practice Problem #5",
+    "text": "Practice Problem #5\nA study by Miller et al. (2004) compared the survival of two kinds of Lake Superior rainbow trout fry (babies). Four thousand fry were from a government hatchery on the lake, whereas 4000 more fry came from wild trout. All 8000 fry were released into a stream flowing into the lake, where they remained for one year. After one year, the researchers found 78 survivors. Of these, 27 were hatchery fish and 51 were wild. Display these results in the most appropriate table. Identify the type of table you used."
+  },
+  {
+    "objectID": "Chapter_2.html#practice-problem-5---main-questions",
+    "href": "Chapter_2.html#practice-problem-5---main-questions",
+    "title": "Data Visualization",
+    "section": "Practice Problem #5 - Main questions",
+    "text": "Practice Problem #5 - Main questions\nA study by Miller et al. (2004) compared the survival of two kinds of Lake Superior rainbow trout fry (babies). Four thousand fry were from a government hatchery on the lake, whereas 4000 more fry came from wild trout. All 8000 fry were released into a stream flowing into the lake, where they remained for one year. After one year, the researchers found 78 survivors. Of these, 27 were hatchery fish and 51 were wild. Display these results in the most appropriate table. Identify the type of table you used.\n\n\nQuestion: Experimental or observational?\n\n\n\n\n\nAnswer: Observational"
+  },
+  {
+    "objectID": "Chapter_2.html#practice-problem-5-1",
+    "href": "Chapter_2.html#practice-problem-5-1",
+    "title": "Data Visualization",
+    "section": "Practice Problem #5",
+    "text": "Practice Problem #5\nA study by Miller et al. (2004) compared the survival of two kinds of Lake Superior rainbow trout fry (babies). Four thousand fry were from a government hatchery on the lake, whereas 4000 more fry came from wild trout. All 8000 fry were released into a stream flowing into the lake, where they remained for one year. After one year, the researchers found 78 survivors. Of these, 27 were hatchery fish and 51 were wild. Display these results in the most appropriate table. Identify the type of table you used.\n\n\nQuestion: Explanatory variables with type?\n\n\n\n\n\nAnswer: Fry source, which is categorical variable with two levels, “hatchery” and “wild”."
+  },
+  {
+    "objectID": "Chapter_2.html#practice-problem-5-2",
+    "href": "Chapter_2.html#practice-problem-5-2",
+    "title": "Data Visualization",
+    "section": "Practice Problem #5",
+    "text": "Practice Problem #5\nA study by Miller et al. (2004) compared the survival of two kinds of Lake Superior rainbow trout fry (babies). Four thousand fry were from a government hatchery on the lake, whereas 4000 more fry came from wild trout. All 8000 fry were released into a stream flowing into the lake, where they remained for one year. After one year, the researchers found 78 survivors. Of these, 27 were hatchery fish and 51 were wild. Display these results in the most appropriate table. Identify the type of table you used.\n\n\nQuestion: Response variables with type?\n\n\n\n\n\nAnswer: “Survival”, which is a categorical variable with two levels, “caught” and “not caught”."
+  },
+  {
+    "objectID": "Chapter_2.html#practice-problem-5-3",
+    "href": "Chapter_2.html#practice-problem-5-3",
+    "title": "Data Visualization",
+    "section": "Practice Problem #5",
+    "text": "Practice Problem #5\n\nIn R: First load the data and get some quick info on the data using the head and str commands.\n\n\nLoad the data:\n\ntroutfry &lt;- read.csv(here::here(\"Data\", \"chapter02\", \"chap02q05FrySurvival.csv\"))"
+  },
+  {
+    "objectID": "Chapter_2.html#practice-problem-5-4",
+    "href": "Chapter_2.html#practice-problem-5-4",
+    "title": "Data Visualization",
+    "section": "Practice Problem #5",
+    "text": "Practice Problem #5\n\nIn R: First load the data and get some quick info on the data using the head and str commands.\n\n\nUse the head command:\n\nhead(troutfry)\n\n  frySource survival\n1      wild survived\n2      wild survived\n3      wild survived\n4      wild survived\n5      wild survived\n6      wild survived"
+  },
+  {
+    "objectID": "Chapter_2.html#practice-problem-5-5",
+    "href": "Chapter_2.html#practice-problem-5-5",
+    "title": "Data Visualization",
+    "section": "Practice Problem #5",
+    "text": "Practice Problem #5\n\nIn R: First load the data and get some quick info on the data using the head and str commands.\n\n\nUse the str command:\n\nstr(troutfry)\n\n'data.frame':   8000 obs. of  2 variables:\n $ frySource: chr  \"wild\" \"wild\" \"wild\" \"wild\" ...\n $ survival : chr  \"survived\" \"survived\" \"survived\" \"survived\" ...\n\n\n\n\nLooks like our data is in raw form, i.e. each row is an observation and each column is a measurement/variable."
+  },
+  {
+    "objectID": "Chapter_2.html#practice-problem-5-6",
+    "href": "Chapter_2.html#practice-problem-5-6",
+    "title": "Data Visualization",
+    "section": "Practice Problem #5",
+    "text": "Practice Problem #5\n\nIn R: Now make a table using the table command.\n\n\n(troutfryTable &lt;- table(troutfry$frySource, troutfry$survival))\n\n          \n           not caught survived\n  hatchery       3973       27\n  wild           3949       51\n\n\n\nNotice the parenthesis around the assignment, which says to output the result.\n\n\n\n\nQuestion: Anything off with this format?"
+  },
+  {
+    "objectID": "Chapter_2.html#practice-problem-5-7",
+    "href": "Chapter_2.html#practice-problem-5-7",
+    "title": "Data Visualization",
+    "section": "Practice Problem #5",
+    "text": "Practice Problem #5\n\nIn R: Now make a table using the table command.\n\n\n(troutfryTable &lt;- table(troutfry$frySource, troutfry$survival))\n\n          \n           not caught survived\n  hatchery       3973       27\n  wild           3949       51\n\n\nNotice the parenthesis around the assignment, which says to output the result.\n\n\nAnswer: Explanatory variable should be along the columns!"
+  },
+  {
+    "objectID": "Chapter_2.html#practice-problem-5-8",
+    "href": "Chapter_2.html#practice-problem-5-8",
+    "title": "Data Visualization",
+    "section": "Practice Problem #5",
+    "text": "Practice Problem #5\n\nIn R: Now make a table using the table command.\n\n\n(troutfryTable &lt;- table(troutfry$frySource, troutfry$survival))\n\n          \n           not caught survived\n  hatchery       3973       27\n  wild           3949       51\n\n\nNotice the parenthesis around the assignment, which says to output the result.\n\nQuestion: So how do we fix it?"
+  },
+  {
+    "objectID": "Chapter_2.html#practice-problem-5-9",
+    "href": "Chapter_2.html#practice-problem-5-9",
+    "title": "Data Visualization",
+    "section": "Practice Problem #5",
+    "text": "Practice Problem #5\n\nIn R: Now make a table using the table command, putting the explanatory variable in the correct dimension.\n\n\n(troutfryTable &lt;- table(troutfry$survival, troutfry$frySource))\n\n            \n             hatchery wild\n  not caught     3973 3949\n  survived         27   51\n\n\n\n\n\nQuestion: Any other changes?"
+  },
+  {
+    "objectID": "Chapter_2.html#practice-problem-5-10",
+    "href": "Chapter_2.html#practice-problem-5-10",
+    "title": "Data Visualization",
+    "section": "Practice Problem #5",
+    "text": "Practice Problem #5\n\nIn R: Now make a table using the table command, putting the explanatory variable in the correct dimension.\n\n\n(troutfryTable &lt;- table(troutfry$survival, troutfry$frySource))\n\n            \n             hatchery wild\n  not caught     3973 3949\n  survived         27   51\n\n\n\n\nAnswer: Maybe “survived” should come before “not caught”, as that might be the most interesting."
+  },
+  {
+    "objectID": "Chapter_2.html#practice-problem-5-11",
+    "href": "Chapter_2.html#practice-problem-5-11",
+    "title": "Data Visualization",
+    "section": "Practice Problem #5",
+    "text": "Practice Problem #5\n\nIn R: Now make a table using the table command, putting the explanatory variable in the correct dimension.\n\n\n(troutfryTable &lt;- table(troutfry$survival, troutfry$frySource))\n\n            \n             hatchery wild\n  not caught     3973 3949\n  survived         27   51\n\n\n\n\nQuestion: How do we change the order of the levels for “survival”?"
+  },
+  {
+    "objectID": "Chapter_2.html#practice-problem-5-12",
+    "href": "Chapter_2.html#practice-problem-5-12",
+    "title": "Data Visualization",
+    "section": "Practice Problem #5",
+    "text": "Practice Problem #5\n\nIn R: Reorder the levels of the “survival” factor…\n\n\nstr(troutfry$survival)\n\n chr [1:8000] \"survived\" \"survived\" \"survived\" \"survived\" \"survived\" ...\n\n\n\n\ntroutfry$survival &lt;- factor(troutfry$survival, levels = c(\"survived\", \"not caught\"))\nstr(troutfry$survival)\n\n Factor w/ 2 levels \"survived\",\"not caught\": 1 1 1 1 1 1 1 1 1 1 ..."
+  },
+  {
+    "objectID": "Chapter_2.html#practice-problem-5-13",
+    "href": "Chapter_2.html#practice-problem-5-13",
+    "title": "Data Visualization",
+    "section": "Practice Problem #5",
+    "text": "Practice Problem #5\n\nIn R: …and remake the table.\n\n\n(troutfryTable &lt;- table(troutfry$survival, troutfry$frySource))\n\n            \n             hatchery wild\n  survived         27   51\n  not caught     3973 3949"
+  },
+  {
+    "objectID": "Chapter_2.html#practice-problem-5-14",
+    "href": "Chapter_2.html#practice-problem-5-14",
+    "title": "Data Visualization",
+    "section": "Practice Problem #5",
+    "text": "Practice Problem #5\n\nIn R: Finally, lets add some margins using the addmargins command.\n\n\naddmargins(troutfryTable)\n\n            \n             hatchery wild  Sum\n  survived         27   51   78\n  not caught     3973 3949 7922\n  Sum            4000 4000 8000"
+  },
+  {
+    "objectID": "Chapter_2.html#practice-problem-5-shearing-sheep",
+    "href": "Chapter_2.html#practice-problem-5-shearing-sheep",
+    "title": "Data Visualization",
+    "section": "Practice Problem #5: Shearing sheep",
+    "text": "Practice Problem #5: Shearing sheep\nThere’s more than one way to shear a sheep…\n\nt(addmargins(table(troutfry)))\n\n            frySource\nsurvival     hatchery wild  Sum\n  survived         27   51   78\n  not caught     3973 3949 7922\n  Sum            4000 4000 8000\n\n\nThe t command transposes the table (i.e. switch horizontal and vertical variable placement)."
+  },
+  {
+    "objectID": "Chapter_2.html#practice-problem-5-mosaic-plot",
+    "href": "Chapter_2.html#practice-problem-5-mosaic-plot",
+    "title": "Data Visualization",
+    "section": "Practice Problem #5: Mosaic plot",
+    "text": "Practice Problem #5: Mosaic plot\n\nIn R: Alright, let’s do some data viz. Draw a mosaic plot.\n\n\nmosaicplot(troutfryTable)"
+  },
+  {
+    "objectID": "Chapter_2.html#practice-problem-5-mosaic-plot-1",
+    "href": "Chapter_2.html#practice-problem-5-mosaic-plot-1",
+    "title": "Data Visualization",
+    "section": "Practice Problem #5: Mosaic plot",
+    "text": "Practice Problem #5: Mosaic plot\n\nIn R: Alright, let’s do some data viz. Draw a mosaic plot.\n\n\n\n\nQuestion: Explanatory variable along vertical axis. How to fix?"
+  },
+  {
+    "objectID": "Chapter_2.html#practice-problem-5-mosaic-plot-2",
+    "href": "Chapter_2.html#practice-problem-5-mosaic-plot-2",
+    "title": "Data Visualization",
+    "section": "Practice Problem #5: Mosaic plot",
+    "text": "Practice Problem #5: Mosaic plot\n\nIn R: Alright, let’s do some data viz. Draw a mosaic plot.\n\n\nmosaicplot(troutfryTable)\n\n\n\n\nAnswer: Transpose the table!"
+  },
+  {
+    "objectID": "Chapter_2.html#practice-problem-5-transpose-table",
+    "href": "Chapter_2.html#practice-problem-5-transpose-table",
+    "title": "Data Visualization",
+    "section": "Practice Problem #5: Transpose table",
+    "text": "Practice Problem #5: Transpose table\n\nIn R: Same command as before, but plot transposed table with the t command.\n\n\nmosaicplot(t(troutfryTable))"
+  },
+  {
+    "objectID": "Chapter_2.html#data-visualization-tidbit",
+    "href": "Chapter_2.html#data-visualization-tidbit",
+    "title": "Data Visualization",
+    "section": "Data Visualization Tidbit",
+    "text": "Data Visualization Tidbit\n\n  \n\nhttps://xkcd.com/833/"
+  },
+  {
+    "objectID": "Chapter_2.html#practice-problem-5-add-axes",
+    "href": "Chapter_2.html#practice-problem-5-add-axes",
+    "title": "Data Visualization",
+    "section": "Practice Problem #5: Add axes",
+    "text": "Practice Problem #5: Add axes\n\nIn R: Final to-do: label your axes! Bonus: Remove the title.\n\n\nmosaicplot(t(troutfryTable), \n           xlab=\"Fry source\", \n           ylab=\"Relative frequency\", \n           main=\"\", \n           cex = 1.5, \n           cex.sub = 1.5, \n           col = c(\"forestgreen\", \"goldenrod1\"))"
+  },
+  {
+    "objectID": "Chapter_2.html#practice-problem-5-add-axes-1",
+    "href": "Chapter_2.html#practice-problem-5-add-axes-1",
+    "title": "Data Visualization",
+    "section": "Practice Problem #5: Add axes",
+    "text": "Practice Problem #5: Add axes\n\nIn R: Final to-do: label your axes! Bonus: Remove the title."
+  },
+  {
+    "objectID": "Chapter_2.html#assignment-problem-33",
+    "href": "Chapter_2.html#assignment-problem-33",
+    "title": "Data Visualization",
+    "section": "Assignment Problem #33",
+    "text": "Assignment Problem #33\nThe cutoff birth date for school entry in British Columbia, Canada, is December 31. As a result, children born in December tend to be the youngest in their grade, whereas those born in January tend to be the oldest. Morrow et al. (2012) examined how this relative age difference influenced diagnosis and treatment of attention deficit/hyperactivity disorder (ADHD). A total of 39,136 boys aged 6 to 12 years and registered in school in 1997 - 1998 had January birth dates. Of these, 2219 were diagnosed with ADHD in that year. A total of 38,977 boys had December birth dates, of which 2870 were diagnosed with ADHD in that year. Display the association between birth month and ADHD diagnosis using a table or graphical method from this chapter. Is there an association?"
+  },
+  {
+    "objectID": "Chapter_2.html#assignment-problem-33---questions",
+    "href": "Chapter_2.html#assignment-problem-33---questions",
+    "title": "Data Visualization",
+    "section": "Assignment Problem #33 - Questions",
+    "text": "Assignment Problem #33 - Questions\nThe cutoff birth date for school entry in British Columbia, Canada, is December 31. As a result, children born in December tend to be the youngest in their grade, whereas those born in January tend to be the oldest. Morrow et al. (2012) examined how this relative age difference influenced diagnosis and treatment of attention deficit/hyperactivity disorder (ADHD). A total of 39,136 boys aged 6 to 12 years and registered in school in 1997 - 1998 had January birth dates. Of these, 2219 were diagnosed with ADHD in that year. A total of 38,977 boys had December birth dates, of which 2870 were diagnosed with ADHD in that year. Display the association between birth month and ADHD diagnosis using a table or graphical method from this chapter. Is there an association?\n\n\nQuestion: Experimental or observational?\n\n\n\n\n\nAnswer: Observational"
+  },
+  {
+    "objectID": "Chapter_2.html#assignment-problem-33---questions-1",
+    "href": "Chapter_2.html#assignment-problem-33---questions-1",
+    "title": "Data Visualization",
+    "section": "Assignment Problem #33 - Questions",
+    "text": "Assignment Problem #33 - Questions\nThe cutoff birth date for school entry in British Columbia, Canada, is December 31. As a result, children born in December tend to be the youngest in their grade, whereas those born in January tend to be the oldest. Morrow et al. (2012) examined how this relative age difference influenced diagnosis and treatment of attention deficit/hyperactivity disorder (ADHD). A total of 39,136 boys aged 6 to 12 years and registered in school in 1997 - 1998 had January birth dates. Of these, 2219 were diagnosed with ADHD in that year. A total of 38,977 boys had December birth dates, of which 2870 were diagnosed with ADHD in that year. Display the association between birth month and ADHD diagnosis using a table or graphical method from this chapter. Is there an association?\n\n\nQuestion: Explanatory variables with type?\n\n\n\n\n\nAnswer: Birth month - categorical with levels “Jan” and “Dec”."
+  },
+  {
+    "objectID": "Chapter_2.html#assignment-problem-33---questions-2",
+    "href": "Chapter_2.html#assignment-problem-33---questions-2",
+    "title": "Data Visualization",
+    "section": "Assignment Problem #33 - Questions",
+    "text": "Assignment Problem #33 - Questions\nThe cutoff birth date for school entry in British Columbia, Canada, is December 31. As a result, children born in December tend to be the youngest in their grade, whereas those born in January tend to be the oldest. Morrow et al. (2012) examined how this relative age difference influenced diagnosis and treatment of attention deficit/hyperactivity disorder (ADHD). A total of 39,136 boys aged 6 to 12 years and registered in school in 1997 - 1998 had January birth dates. Of these, 2219 were diagnosed with ADHD in that year. A total of 38,977 boys had December birth dates, of which 2870 were diagnosed with ADHD in that year. Display the association between birth month and ADHD diagnosis using a table or graphical method from this chapter. Is there an association?\n\n\nQuestion: Response variables with type?\n\n\n\n\n\nAnswer: ADHD diagnosis - categorical with levels “ADHD” and “no ADHD”."
+  },
+  {
+    "objectID": "Chapter_2.html#assignment-problem-33-adhd---load-data",
+    "href": "Chapter_2.html#assignment-problem-33-adhd---load-data",
+    "title": "Data Visualization",
+    "section": "Assignment Problem #33: ADHD - Load data",
+    "text": "Assignment Problem #33: ADHD - Load data\n\nIn R: Load the dataset and look at the structure of the data.\n\n\nadhd &lt;- read.csv(here::here(\"Data\", \"chapter02\", \"chap02q33BirthMonthADHD.csv\"))\nstr(adhd)\n\n'data.frame':   4 obs. of  3 variables:\n $ birthMonth : chr  \"January\" \"January\" \"December\" \"December\"\n $ diagnosis  : chr  \"ADHD\" \"no ADHD\" \"ADHD\" \"no ADHD\"\n $ frequencies: int  2219 36917 2870 36107"
+  },
+  {
+    "objectID": "Chapter_2.html#assignment-problem-33-adhd---look-at-data",
+    "href": "Chapter_2.html#assignment-problem-33-adhd---look-at-data",
+    "title": "Data Visualization",
+    "section": "Assignment Problem #33: ADHD - Look at data",
+    "text": "Assignment Problem #33: ADHD - Look at data\n\nQuestion: Is this processed or raw data?\n\n\n\n  birthMonth diagnosis frequencies\n1    January      ADHD        2219\n2    January   no ADHD       36917\n3   December      ADHD        2870\n4   December   no ADHD       36107\n\n\n\n\n\nAnswer: Processed! They have already counted the data!\n\n\n\n\n\n\nIn R: Transform this into a more appropriate form."
+  },
+  {
+    "objectID": "Chapter_2.html#assignment-problem-33-adhd---transform-data",
+    "href": "Chapter_2.html#assignment-problem-33-adhd---transform-data",
+    "title": "Data Visualization",
+    "section": "Assignment Problem #33: ADHD - Transform data",
+    "text": "Assignment Problem #33: ADHD - Transform data\n\nIn R: Transform this into a more appropriate form.\n\n\n(adhdMatrix &lt;- matrix(adhd$frequencies, \n                      nrow = 2, \n                      ncol = 2, \n                      dimnames = list(c(\"Diagnosed ADHD\", \"Not diagnosed\"), \n                                      c(\"Jan\",\"Dec\"))))\n\n                 Jan   Dec\nDiagnosed ADHD  2219  2870\nNot diagnosed  36917 36107\n\n\n\n\n  birthMonth diagnosis frequencies\n1    January      ADHD        2219\n2    January   no ADHD       36917\n3   December      ADHD        2870\n4   December   no ADHD       36107"
+  },
+  {
+    "objectID": "Chapter_2.html#assignment-problem-33-adhd---hint-for-hw",
+    "href": "Chapter_2.html#assignment-problem-33-adhd---hint-for-hw",
+    "title": "Data Visualization",
+    "section": "Assignment Problem #33: ADHD - Hint for HW",
+    "text": "Assignment Problem #33: ADHD - Hint for HW\nLook at Chapter 2, Example 2.3A. Bird malaria to see how to plot with data of this type. In particular, note that grouped barplot (using the barplot command) and mosaic plots (using the mosaicplot command) can work on matrices or tables."
+  },
+  {
+    "objectID": "Chapter_2.html#assignment-problem-35",
+    "href": "Chapter_2.html#assignment-problem-35",
+    "title": "Data Visualization",
+    "section": "Assignment Problem #35",
+    "text": "Assignment Problem #35\nThe following data are from Mattison et al. (2012), who carried out an experiment with rhesus monkeys to test whether a reduction in food intake extends life span (as measured in years). The data are the life spans of 19 male and 15 female monkeys who were randomly assigned a normal nutritious diet or a similar diet reduced in amount by 30%. All monkeys were adults at the start of the study."
+  },
+  {
+    "objectID": "Chapter_2.html#assignment-problem-35-1",
+    "href": "Chapter_2.html#assignment-problem-35-1",
+    "title": "Data Visualization",
+    "section": "Assignment Problem #35",
+    "text": "Assignment Problem #35\nThe following data are from Mattison et al. (2012), who carried out an experiment with rhesus monkeys to test whether a reduction in food intake extends life span (as measured in years). The data are the life spans of 19 male and 15 female monkeys who were randomly assigned a normal nutritious diet or a similar diet reduced in amount by 30%. All monkeys were adults at the start of the study.\n\nGraph the results, using the most appropriate method and following the four principles of good graph design.\nAccording to your graph, which difference in life span is greater: that between the sexes, or that between diet groups?\n\n\n\n\nOther questions: Experimental or observational? Explanatory and response variables?"
+  },
+  {
+    "objectID": "Chapter_2.html#assignment-problem-35-2",
+    "href": "Chapter_2.html#assignment-problem-35-2",
+    "title": "Data Visualization",
+    "section": "Assignment Problem #35",
+    "text": "Assignment Problem #35\nThe following data are from Mattison et al. (2012), who carried out an experiment with rhesus monkeys to test whether a reduction in food intake extends life span (as measured in years). The data are the life spans of 19 male and 15 female monkeys who were randomly assigned a normal nutritious diet or a similar diet reduced in amount by 30%. All monkeys were adults at the start of the study.\n\n\nAnswer: This is an experimental procedure.\n\n\n\n\n\nAnswer: Explanatory variables are sex and food intake, both of which are categorical and have 2 levels.\n\n\n\n\n\n\nAnswer: Response variable is life span, which is numerical and continuous."
+  },
+  {
+    "objectID": "Chapter_2.html#assignment-problem-35---look-at-data",
+    "href": "Chapter_2.html#assignment-problem-35---look-at-data",
+    "title": "Data Visualization",
+    "section": "Assignment Problem #35 - Look at data",
+    "text": "Assignment Problem #35 - Look at data\n\n\n'data.frame':   34 obs. of  3 variables:\n $ sex          : chr  \"female\" \"female\" \"female\" \"female\" ...\n $ foodTreatment: chr  \"reduced\" \"reduced\" \"reduced\" \"reduced\" ...\n $ lifespan     : num  16.5 18.9 22.6 27.8 30.2 30.7 35.9 23.7 24.5 24.7 ...\n\n\n\nCategories of the sex variable:\n\n\n[1] \"female\" \"male\"  \n\n\n\n\nCategories of the foodTreatment variable:\n\n\n[1] \"control\" \"reduced\""
+  },
+  {
+    "objectID": "Chapter_2.html#assignment-problem-35---look-at-data-1",
+    "href": "Chapter_2.html#assignment-problem-35---look-at-data-1",
+    "title": "Data Visualization",
+    "section": "Assignment Problem #35 - Look at data",
+    "text": "Assignment Problem #35 - Look at data\n\nhead(foodforlife)\n\n     sex foodTreatment lifespan\n1 female       reduced     16.5\n2 female       reduced     18.9\n3 female       reduced     22.6\n4 female       reduced     27.8\n5 female       reduced     30.2\n6 female       reduced     30.7\n\n\n\n\nQuestion: Is this data in the right form for graphing?"
+  },
+  {
+    "objectID": "Chapter_2.html#assignment-problem-35-3",
+    "href": "Chapter_2.html#assignment-problem-35-3",
+    "title": "Data Visualization",
+    "section": "Assignment Problem #35",
+    "text": "Assignment Problem #35\nTwo explanatory variables? Map one variable to the \\(x\\)-axis and the other to a different aesthetic.\n\n\nggplot(data = foodforlife, aes(x = foodTreatment, y = lifespan, color = sex, shape = sex)) +\n    geom_jitter(size = 3, width = 0.15, height = 0, alpha = 0.7) +\n    labs(x = \"Food Intake\", y = \"Lifespan (Years)\", color = \"Sex\", shape = \"Sex\") + \n    theme_classic()"
+  }
+]

@@ -1,0 +1,766 @@
+---
+title: "Data Visualization"
+subtitle: "January 30, 2026"
+format:
+  revealjs: 
+    chalkboard: true
+    html-math-method: mathjax
+    slide-number: true
+    scrollable: true
+    css: main.css
+    self-contained-math: true
+    comments:
+      hypothesis: true
+---
+
+```{r}
+#| include: false
+library(tidyverse)
+library(here)
+here::i_am("Lectures/Chapter 02 - Data Visualization/Chapter_2.qmd")
+```
+
+## Quote of the day
+
+> "Maturity of mind is the capacity to endure uncertainty."
+
+<span style="float:right;">-  John Finley</span> 
+
+## Random sampling
+
+The main assumptions of all statistical techniques is that your data come from a *random sample*.
+
+> <p class="definition"><strong>Definition</strong>:  In a <emph>random sample</emph>, each member of a population has an equal and independent chance of being selected.</p>
+
+. . .
+
+Random sampling 
+
+::: {.incremental}
+
+ 1. minimizes bias (**equal**) and 
+ 2. makes it possible to measure the amount of (*quantify precision*) sampling error (**independent**)
+ 
+:::
+
+## Random sampling (Class discussion)
+
+In a recent study, researchers took electrophysiological measurements from the brains of two rhesus macaques (monkeys). Forty neurons were tested in each monkey, yielding a total of 80 measurements.
+
+. . .
+
+ 1. Do the 80 neurons constitute a random sample? Why or why not?
+ 
+. . .
+
+ **Lack of independence**
+
+## Random sampling (Class discussion)
+
+In a recent study, researchers took electrophysiological measurements from the brains of two rhesus macaques (monkeys). Forty neurons were tested in each monkey, yielding a total of 80 measurements.
+
+ 2. If the 80 measurements were analyzed as though they constituted a random sample, what consequences would this have for the estimate of the measurement in the monkey population?
+
+. . .
+
+ **Incorrect precision of estimate (most likely underestimated)**
+ 
+## Random sampling and pseudoreplication
+
+> <p class="definition"><strong>Reminder:</strong> Whether a sample is a <emph>random sample</emph> depends on:
+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(a) What is the population of interest?<br>
+&nbsp;&nbsp;&nbsp;&nbsp;(b) What is considered a <emph>replicate</emph>?
+</p>
+
+## Random sampling and pseudoreplication
+
+> <p class="definition"><strong>Definition:</strong> A <emph>replicate</emph> is an independent unit of a sample from a population.</p> 
+
+. . .
+
+Treating replicates as if they were independent when they are not is called **pseudoreplication**.
+
+. . .
+
+Pseudoreplication ends up (1) giving a false sense of increased precision, and (2) reduces the generality of the results.
+
+## Replication: Example
+
+**Assignment Problem 21**
+
+> In a study of heart rate in ocean-diving birds, researchers harnessed 10 randomly sampled, wild-caught cormorants to a laboratory contraption that monitored vital signs. Each cormorant was subjected to six artificial "dives" over the following week (one dive per day). A dive consisted of rapidly immersing the head of the bird in water by tipping the harness. In this way, a sample of 60 measurements of heart rate in diving birds was obtained. Do these 60 measurements represent a random sample? Why or why not?
+
+## Data Visualization
+
+<center>
+<a href="https://github.com/allisonhorst/stats-illustrations/blob/master/rstats-artwork/presenting_monster.png">
+<img src="figures/presenting_monster.png" width="400px">
+</a>
+<p><small>Allison Horst</small></p>
+</center>
+
+. . .
+
+> "Numerical quantities focus on expected values, graphical summaries on unexpected values."
+
+<span style="float:right;"> - John Tukey</span>
+
+## Communicating with data visualization
+
+<center>
+<a href="http://www.gapminder.org/">
+<img src="figures/GapMinder.png" width="600px">
+</a>
+<p><small>http://www.gapminder.org/</small></p>
+</center>
+
+## Data is beautiful!
+
+<center>
+<a href="https://www.reddit.com/r/dataisbeautiful">
+<img src="figures/DataTNG.jpg">
+</a>
+<p><small>https://www.reddit.com/r/dataisbeautiful</small></p>
+</center>
+
+## Data is ugly!
+
+<center>
+<a href="https://www.reddit.com/r/dataisugly">
+<img src="figures/UglyDataViz.jpg" width="500px">
+</a>
+<p><small>https://www.reddit.com/r/dataisugly</small></p>
+</center>
+
+## What is data?
+
+> <p class="definition"><strong>Definition</strong>: <emph>Variables</emph> are characteristics that differ among objects of interest.</p>
+
+. . .
+
+> <p class="definition"><strong>Definition</strong>: <emph>Data</emph> are the measurements of one or more variables made on a sample of objects of interest.</p>
+
+. . .
+
+Data, essentially, is *any* measurement of the real world since
+
+- $n=1$ counts as a sample,
+- variables can technically have only one possible value (i.e. no variation)
+
+## Types of data
+
+::: {.incremental}
+- Categorical variable (*qualitative*)
+  - Nominal (levels have no inherent ordering)
+  - Ordinal (levels have an inherent ordering)
+:::
+
+. . .
+
+  **The `factor` data type in R?**
+
+::: {.incremental}
+- Numerical variable (*quantitative*)
+  - Continuous
+  - Discrete
+:::
+
+. . .
+
+  **The `numeric` data type in R?**
+
+
+## Types of data (Class discussion)
+
+> <p class="discuss"><strong>Discuss</strong>:  Would the fraction of birds in a large sample infected with avian flu virus be a discrete or continuous numerical variable?</p>
+
+. . .
+
+> <p class="definition"><strong>Answer:</strong> Neither!  The variable of interest here is actually categorical (nominal).  Why?</p>
+
+. . .
+
+Ask yourself the following questions:
+ 
+::: {.incremental}
+ * What is the population of interest?
+ * What measurement is being taken on objects in population?
+ * What are the characteristics of this measurement (i.e. data type)?
+:::
+
+## Plots and data types
+
+**Frequency distributions of univariate data**
+
+Type of data | Graphical method
+------------ | ----------------
+Categorical  | Bar graph
+Numerical    | Histogram
+
+## Plots and data types
+
+**Showing association of bivariate data**
+
+Type of data    | Graphical method
+--------------- | ----------------
+Two numerical   | Scatter plot
+"               | Line plot
+"               | Map
+Two categorical | Grouped bar graph
+"               | Mosaic plot
+Mixed           | Strip chart
+"               | Box plot
+"               | Multiple histograms
+"               | Cumulative frequency distributions
+
+## Plots and data types
+
+<center>
+<img src="figures/Graphical_Methods.png" width="800px">
+</center>
+
+## Visualize before you analyze!!!
+
+Data visualization is *one step* in **exploratory data analysis**.
+
+> <p class="quote"><strong>Quote:</strong> ...the first step in any data analysis or statistical procedure is to graph the data and look at it.  Humans are a visual species, with brains evolved to process visual information.  Take advantage of millions of years of evolution, and look at visual representations of your data before doing anything else.</p>
+
+<span style="float:right;">- Whitlock & Schluter</span>
+
+## Visualize before you analyze!!!
+
+Data visualization is *one step* in **exploratory data analysis**.
+
+![](figures/viz-model.png)
+
+## Four Rules of Graphing
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+![](figures/summary_statistics.png)
+
+:::
+
+::: {.column width="50%"}
+
+::: {.incremental}
+- Show the data.
+- Make patterns in the data easy to see.
+- Represent magnitudes honestly.
+- Draw graphical elements clearly.
+:::
+
+:::
+
+::::
+
+## Transform before visualize!
+
+> <p class="discuss"><strong>If you want to graph some data, you most likely will need to manipulate the data first to put it in the right form.</strong></p>
+
+![](figures/transform-viz.png)
+
+## Figure 2.1-2. Locust serotonin
+
+*__Strip chart__ of serotonin levels in the central nervous system of desert locusts that were experimentally crowded for 0 (the control group), 1, and 2 hours.* (left panel)
+
+![](figures/whitlock_2.1-2.jpg)
+
+## Figure 2.1-2. Locust serotonin - Load data
+
+**Read the data and store in data frame** (here named locustData). The following command uses `read.csv` to grab the data from a file on my computer.
+
+```{r}
+#| echo: TRUE
+locustData <- read.csv(here("Data", "chapter02", "chap02f1_2locustSerotonin.csv"))
+```
+
+. . .
+
+The `read.csv` command reads a CSV (comma-separated value) file.  It's argument can be a file on your computer or a location to the file on the web via a URL.
+
+. . .
+
+> <p class="discuss"><strong>Question:</strong>  So where is the data for the book?</p>
+
+## Figure 2.1-2. Locust serotonin - Look at data
+
+**Show the first few lines of the data**, to ensure it read correctly. Determine the number of cases in the data.
+
+```{r}
+#| echo: TRUE
+head(locustData)
+```
+
+## Figure 2.1-2. Locust serotonin - Look at data
+
+**Show the first few lines of the data**, to ensure it read correctly. Determine the number of cases in the data.
+
+```{r}
+#| echo: TRUE
+nrow(locustData)
+```
+
+## Figure 2.1-2. Locust serotonin - Look at data
+
+**Check the object type of the variables** using `str`.
+
+```{r}
+#| echo: TRUE
+str(locustData)
+```
+
+## Figure 2.1-2. Locust serotonin - Graph data
+
+**Draw a stripchart** (reproduces Figure 2.1-2). 
+
+```{r locust_chart}
+#| echo: TRUE
+#| eval: FALSE
+ggplot(data = locustData, aes(x = treatmentTime, y = serotoninLevel)) +
+    geom_jitter(color = "firebrick", size = 3, width = 0.15) +
+    labs(x = "Treatment time (hours)", y = "Serotonin (pmoles)") + 
+    theme_classic()
+```
+
+## Figure 2.1-2. Locust serotonin - Graph data
+
+**Draw a stripchart** (reproduces Figure 2.1-2). 
+
+```{r ref.label="locust_chart", echo=F, fig.width=7, fig.height=5}
+```
+
+## Practice Problem #5
+
+A study by Miller et al. (2004) compared the survival of two kinds of Lake Superior rainbow trout fry (babies). Four thousand fry were from a government hatchery on the lake, whereas 4000 more fry came from wild trout. All 8000 fry were released into a stream flowing into the lake, where they remained for one year.  After one year, the researchers found 78 survivors.  Of these, 27 were hatchery fish and 51 were wild.  Display these results in the most appropriate table.  Identify the type of table you used.
+
+## Practice Problem #5 - Main questions
+
+A study by Miller et al. (2004) compared the survival of two kinds of Lake Superior rainbow trout fry (babies). Four thousand fry were from a government hatchery on the lake, whereas 4000 more fry came from wild trout. All 8000 fry were released into a stream flowing into the lake, where they remained for one year.  After one year, the researchers found 78 survivors.  Of these, 27 were hatchery fish and 51 were wild.  Display these results in the most appropriate table.  Identify the type of table you used.
+
+> <p class="discuss"><strong>Question</strong>: Experimental or observational?</p>
+
+. . .
+
+> <p class="definition"><strong>Answer</strong>: Observational</p>
+
+## Practice Problem #5
+
+A study by Miller et al. (2004) compared the survival of two kinds of Lake Superior rainbow trout fry (babies). Four thousand fry were from a government hatchery on the lake, whereas 4000 more fry came from wild trout. All 8000 fry were released into a stream flowing into the lake, where they remained for one year.  After one year, the researchers found 78 survivors.  Of these, 27 were hatchery fish and 51 were wild.  Display these results in the most appropriate table.  Identify the type of table you used.
+
+> <p class="discuss"><strong>Question</strong>: Explanatory variables with type?</p>
+
+. . .
+
+> <p class="definition"><strong>Answer</strong>: Fry source, which is categorical variable with two levels, "hatchery" and "wild".
+</p>
+
+## Practice Problem #5
+
+A study by Miller et al. (2004) compared the survival of two kinds of Lake Superior rainbow trout fry (babies). Four thousand fry were from a government hatchery on the lake, whereas 4000 more fry came from wild trout. All 8000 fry were released into a stream flowing into the lake, where they remained for one year.  After one year, the researchers found 78 survivors.  Of these, 27 were hatchery fish and 51 were wild.  Display these results in the most appropriate table.  Identify the type of table you used.
+
+> <p class="discuss"><strong>Question</strong>: Response variables with type?</p>
+
+. . .
+
+> <p class="definition"><strong>Answer</strong>: "Survival", which is a categorical variable with two levels, "caught" and "not caught".
+</p>
+
+## Practice Problem #5
+
+<div class="discuss"><strong>In R</strong>: First load the data and get some quick info on the data using the <emph>head</emph> and <emph>str</emph> commands.</div>
+
+. . .
+
+Load the data:
+```{r}
+#| echo: TRUE
+troutfry <- read.csv(here::here("Data", "chapter02", "chap02q05FrySurvival.csv"))
+```
+
+## Practice Problem #5
+
+<div class="discuss"><strong>In R</strong>: First load the data and get some quick info on the data using the <emph>head</emph> and <emph>str</emph> commands.</div>
+
+. . .
+
+Use the `head` command:
+```{r}
+#| echo: TRUE
+head(troutfry)
+```
+
+## Practice Problem #5
+
+<div class="discuss"><strong>In R</strong>: First load the data and get some quick info on the data using the <emph>head</emph> and <emph>str</emph> commands.</div>
+
+. . .
+
+Use the `str` command:
+```{r}
+#| echo: TRUE
+str(troutfry)
+```
+
+. . .
+
+Looks like our data is in raw form, i.e. each row is an observation and each column is a measurement/variable.
+
+## Practice Problem #5
+
+<div class="discuss"><strong>In R</strong>: Now make a table using the <emph>table</emph> command.</div>
+
+```{r}
+#| echo: TRUE
+(troutfryTable <- table(troutfry$frySource, troutfry$survival))
+```
+
+. . .
+
+*Notice the parenthesis around the assignment, which says to output the result.*
+
+. . .
+
+> <p class="discuss"><strong>Question</strong>: Anything off with this format?</p>
+
+## Practice Problem #5
+
+<div class="discuss"><strong>In R</strong>: Now make a table using the <emph>table</emph> command.</div>
+
+```{r}
+#| echo: TRUE
+(troutfryTable <- table(troutfry$frySource, troutfry$survival))
+```
+
+*Notice the parenthesis around the assignment, which says to output the result.*
+
+> <p class="definition"><strong>Answer</strong>: Explanatory variable should be along the columns!</p>
+
+## Practice Problem #5
+
+<div class="discuss"><strong>In R</strong>: Now make a table using the <emph>table</emph> command.</div>
+
+```{r}
+#| echo: TRUE
+(troutfryTable <- table(troutfry$frySource, troutfry$survival))
+```
+
+*Notice the parenthesis around the assignment, which says to output the result.*
+
+<div class="discuss"><strong>Question</strong>: So how do we fix it?</div>
+
+## Practice Problem #5
+
+<div class="discuss"><strong>In R</strong>: Now make a table using the <emph>table</emph> command, <emph>putting the explanatory variable in the correct dimension</emph>.</div>
+
+```{r}
+#| echo: TRUE
+(troutfryTable <- table(troutfry$survival, troutfry$frySource))
+```
+
+. . .
+
+> <p class="discuss"><strong>Question</strong>: Any other changes?</p>
+
+## Practice Problem #5
+
+<div class="discuss"><strong>In R</strong>: Now make a table using the <emph>table</emph> command, <emph>putting the explanatory variable in the correct dimension</emph>.</div>
+
+```{r}
+#| echo: TRUE
+(troutfryTable <- table(troutfry$survival, troutfry$frySource))
+```
+
+> <p class="definition"><strong>Answer</strong>: Maybe "survived" should come before "not caught", as that might be the most interesting.</p>
+
+## Practice Problem #5
+
+<div class="discuss"><strong>In R</strong>: Now make a table using the <emph>table</emph> command, <emph>putting the explanatory variable in the correct dimension</emph>.</div>
+
+```{r}
+#| echo: TRUE
+(troutfryTable <- table(troutfry$survival, troutfry$frySource))
+```
+
+> <p class="discuss"><strong>Question</strong>: How do we change the order of the levels for "survival"?</p>
+
+## Practice Problem #5
+
+<div class="discuss"><strong>In R</strong>: Reorder the levels of the "survival" factor...</div>
+
+```{r}
+#| echo: TRUE
+str(troutfry$survival)
+```
+
+. . .
+
+```{r}
+#| echo: TRUE
+troutfry$survival <- factor(troutfry$survival, levels = c("survived", "not caught"))
+str(troutfry$survival)
+```
+
+## Practice Problem #5
+
+<div class="discuss"><strong>In R</strong>: ...and remake the table.</div>
+
+```{r}
+#| echo: TRUE
+(troutfryTable <- table(troutfry$survival, troutfry$frySource))
+```
+
+## Practice Problem #5
+
+<div class="discuss"><strong>In R</strong>: Finally, lets add some margins using the <emph>addmargins</emph> command.</div>
+
+```{r}
+#| echo: TRUE
+addmargins(troutfryTable)
+```
+
+## Practice Problem #5: Shearing sheep
+
+There's more than one way to shear a sheep...
+
+```{r}
+#| echo: TRUE
+t(addmargins(table(troutfry)))
+```
+
+The `t` command *transposes* the table (i.e. switch horizontal and vertical variable placement).
+
+## Practice Problem #5: Mosaic plot
+
+<div class="discuss"><strong>In R</strong>: Alright, let's do some data viz.  Draw a mosaic plot.</div>
+
+```{r, fig.height=5}
+#| echo: TRUE
+mosaicplot(troutfryTable)
+```
+
+## Practice Problem #5: Mosaic plot
+
+<div class="discuss"><strong>In R</strong>: Alright, let's do some data viz.  Draw a mosaic plot.</div>
+
+```{r, fig.height=5}
+mosaicplot(troutfryTable)
+```
+
+> <p class="discuss"><strong>Question</strong>: Explanatory variable along vertical axis.  How to fix?</p>
+
+## Practice Problem #5: Mosaic plot
+
+<div class="discuss"><strong>In R</strong>: Alright, let's do some data viz.  Draw a mosaic plot.</div>
+
+```{r, fig.height=5}
+#| echo: TRUE
+mosaicplot(troutfryTable)
+```
+
+> <p class="definition"><strong>Answer</strong>: Transpose the table!</p>
+
+## Practice Problem #5: Transpose table
+
+<div class="discuss"><strong>In R</strong>: Same command as before, but plot transposed table with the <emph>t</emph> command.</div>
+
+```{r, fig.height=5}
+#| echo: TRUE
+mosaicplot(t(troutfryTable))
+```
+
+## Data Visualization Tidbit
+
+<center>
+<a href="https://xkcd.com/833/">
+<img src="figures/convincing.png">
+</a>
+<p><small>https://xkcd.com/833/</small></p>
+</center>
+
+## Practice Problem #5: Add axes
+
+<div class="discuss"><strong>In R</strong>: Final to-do: label your axes!  <emph>Bonus</emph>: Remove the title.</div>
+
+```{r mosaic_plot, fig.height=5}
+#| echo: TRUE
+#| eval: FALSE
+mosaicplot(t(troutfryTable), 
+           xlab="Fry source", 
+           ylab="Relative frequency", 
+           main="", 
+           cex = 1.5, 
+           cex.sub = 1.5, 
+           col = c("forestgreen", "goldenrod1"))
+```
+
+## Practice Problem #5: Add axes
+
+<div class="discuss"><strong>In R</strong>: Final to-do: label your axes!  <emph>Bonus</emph>: Remove the title.</div>
+
+```{r, ref.label="mosaic_plot", echo=F, fig.width=8, fig.height=6}
+```
+
+## Assignment Problem #33
+
+The cutoff birth date for school entry in British Columbia, Canada, is December 31.  As a result, children born in December tend to be the youngest in their grade, whereas those born in January tend to be the oldest.  Morrow et al. (2012) examined how this relative age difference influenced diagnosis and treatment of attention deficit/hyperactivity disorder (ADHD).  A total of 39,136 boys aged 6 to 12 years and registered in school in 1997 - 1998 had January birth dates.  Of these, 2219 were diagnosed with ADHD in that year.  A total of 38,977 boys had December birth dates, of which 2870 were diagnosed with ADHD in that year.  **Display the association between birth month and ADHD diagnosis using a table or graphical method from this chapter.  Is there an association?**
+
+## Assignment Problem #33 - Questions
+
+<small>The cutoff birth date for school entry in British Columbia, Canada, is December 31.  As a result, children born in December tend to be the youngest in their grade, whereas those born in January tend to be the oldest.  Morrow et al. (2012) examined how this relative age difference influenced diagnosis and treatment of attention deficit/hyperactivity disorder (ADHD).  A total of 39,136 boys aged 6 to 12 years and registered in school in 1997 - 1998 had January birth dates.  Of these, 2219 were diagnosed with ADHD in that year.  A total of 38,977 boys had December birth dates, of which 2870 were diagnosed with ADHD in that year.  **Display the association between birth month and ADHD diagnosis using a table or graphical method from this chapter.  Is there an association?**</small>
+
+> <p class="discuss"><strong>Question</strong>: Experimental or observational?</p>
+
+. . .
+
+> <p class="definition"><strong>Answer</strong>: Observational</p>
+
+## Assignment Problem #33 - Questions
+
+<small>The cutoff birth date for school entry in British Columbia, Canada, is December 31.  As a result, children born in December tend to be the youngest in their grade, whereas those born in January tend to be the oldest.  Morrow et al. (2012) examined how this relative age difference influenced diagnosis and treatment of attention deficit/hyperactivity disorder (ADHD).  A total of 39,136 boys aged 6 to 12 years and registered in school in 1997 - 1998 had January birth dates.  Of these, 2219 were diagnosed with ADHD in that year.  A total of 38,977 boys had December birth dates, of which 2870 were diagnosed with ADHD in that year.  **Display the association between birth month and ADHD diagnosis using a table or graphical method from this chapter.  Is there an association?**</small>
+
+> <p class="discuss"><strong>Question</strong>: Explanatory variables with type?</p>
+
+. . .
+
+> <p class="definition"><strong>Answer</strong>: Birth month - categorical with levels "Jan" and "Dec".
+</p>
+
+## Assignment Problem #33 - Questions
+
+<small>The cutoff birth date for school entry in British Columbia, Canada, is December 31.  As a result, children born in December tend to be the youngest in their grade, whereas those born in January tend to be the oldest.  Morrow et al. (2012) examined how this relative age difference influenced diagnosis and treatment of attention deficit/hyperactivity disorder (ADHD).  A total of 39,136 boys aged 6 to 12 years and registered in school in 1997 - 1998 had January birth dates.  Of these, 2219 were diagnosed with ADHD in that year.  A total of 38,977 boys had December birth dates, of which 2870 were diagnosed with ADHD in that year.  **Display the association between birth month and ADHD diagnosis using a table or graphical method from this chapter.  Is there an association?**</small>
+
+> <p class="discuss"><strong>Question</strong>: Response variables with type?</p>
+
+. . .
+
+> <p class="definition"><strong>Answer</strong>: ADHD diagnosis - categorical with levels "ADHD" and "no ADHD".
+</p>
+
+## Assignment Problem #33: ADHD - Load data
+
+<div class="discuss"><strong>In R</strong>: Load the dataset and look at the structure of the data.</div>
+
+```{r}
+#| echo: TRUE
+adhd <- read.csv(here::here("Data", "chapter02", "chap02q33BirthMonthADHD.csv"))
+str(adhd)
+```
+
+## Assignment Problem #33: ADHD - Look at data
+
+<div class="discuss"><strong>Question</strong>: Is this processed or raw data?</div>
+
+```{r}
+head(adhd)
+```
+
+. . .
+
+> <p class="definition"><strong>Answer</strong>:  Processed!  They have already counted the data!</p>
+
+. . .
+
+> <p class="discuss"><strong>In R</strong>: Transform this into a more appropriate form.</p>
+
+## Assignment Problem #33: ADHD - Transform data
+
+<div class="discuss"><strong>In R</strong>: Transform this into a more appropriate form.</div>
+
+```{r}
+#| echo: TRUE
+(adhdMatrix <- matrix(adhd$frequencies, 
+                      nrow = 2, 
+                      ncol = 2, 
+                      dimnames = list(c("Diagnosed ADHD", "Not diagnosed"), 
+                                      c("Jan","Dec"))))
+```
+
+```{r}
+head(adhd)
+```
+
+## Assignment Problem #33: ADHD - Hint for HW
+
+Look at [Chapter 2, Example 2.3A](https://whitlockschluter3e.zoology.ubc.ca/RExamples/Rcode_Chapter_2.html#example_23a_bird_malaria). Bird malaria to see how to plot with data of this type.  **In particular, note that grouped barplot (using the `barplot` command) and mosaic plots (using the `mosaicplot` command) can work on matrices or tables.**
+
+## Assignment Problem #35
+
+The following data are from Mattison et al. (2012), who carried out an experiment with rhesus monkeys to test whether a reduction in food intake extends life span (as measured in years).  The data are the life spans of 19 male and 15 female monkeys who were randomly assigned a normal nutritious diet or a similar diet reduced in amount by 30%.  All monkeys were adults at the start of the study.
+
+## Assignment Problem #35
+
+<small>The following data are from Mattison et al. (2012), who carried out an experiment with rhesus monkeys to test whether a reduction in food intake extends life span (as measured in years).  The data are the life spans of 19 male and 15 female monkeys who were randomly assigned a normal nutritious diet or a similar diet reduced in amount by 30%.  All monkeys were adults at the start of the study.</small>
+
+ 
+1. Graph the results, using the most appropriate method and following the four principles of good graph design.
+2. According to your graph, which difference in life span is greater: that between the sexes, or that between diet groups?
+
+. . .
+
+> <p class="discuss"><strong>Other questions</strong>: Experimental or observational?  Explanatory and response variables?</p>
+
+## Assignment Problem #35
+
+<small>The following data are from Mattison et al. (2012), who carried out an experiment with rhesus monkeys to test whether a reduction in food intake extends life span (as measured in years).  The data are the life spans of 19 male and 15 female monkeys who were randomly assigned a normal nutritious diet or a similar diet reduced in amount by 30%.  All monkeys were adults at the start of the study.</small>
+
+> <p class="definition"><strong>Answer</strong>: This is an experimental procedure.</p>
+
+. . .
+
+> <p class="definition"><strong>Answer</strong>: Explanatory variables are sex and food intake, both of which are categorical and have 2 levels.</p>
+
+. . .
+
+> <p class="definition"><strong>Answer</strong>: Response variable is life span, which is numerical and continuous.</p>
+
+## Assignment Problem #35 - Look at data
+
+```{r}
+# foodforlife <- read.csv(paste0(here::here(), "/Homeworks/Homework2/chap02q35FoodReductionLifespan.csv"))
+foodforlife <- read.csv(paste0(here::here(), "/Data/chapter02/chap02q35FoodReductionLifespan.csv"))
+str(foodforlife)
+```
+
+. . .
+
+Categories of the `sex` variable:
+```{r}
+levels(as.factor(foodforlife$sex))
+```
+
+. . .
+
+Categories of the `foodTreatment` variable:
+```{r}
+levels(as.factor(foodforlife$foodTreatment))
+```
+
+## Assignment Problem #35 - Look at data
+
+```{r}
+#| echo: TRUE
+head(foodforlife)
+```
+
+> <p class="discuss"><strong>Question</strong>: Is this data in the right form for graphing?</p>
+
+## Assignment Problem #35
+
+Two explanatory variables? Map one variable to the $x$-axis and the other to a different _aesthetic_.
+
+. . .
+
+```{r}
+#| echo: true
+#| fig-height: 3
+#| fig-width: 6.5
+#| output-location: fragment
+ggplot(data = foodforlife, aes(x = foodTreatment, y = lifespan, color = sex, shape = sex)) +
+    geom_jitter(size = 3, width = 0.15, height = 0, alpha = 0.7) +
+    labs(x = "Food Intake", y = "Lifespan (Years)", color = "Sex", shape = "Sex") + 
+    theme_classic()
+```
